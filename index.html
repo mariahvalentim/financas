@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Finanças</title>
+    <meta name="theme-color" content="#F4F5F7" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Finanças" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background: #F4F5F7;
+        -webkit-text-size-adjust: 100%;
+        -webkit-tap-highlight-color: transparent;
+        overscroll-behavior: none;
+      }
+      body {
+        overflow: hidden;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+      /* no iPhone o Safari dá zoom em campos com letra menor que 16px */
+      input, textarea, select {
+        font-size: max(16px, 1em) !important;
+      }
+    </style>
+  <meta name="theme-color" content="#F4F5F7">
+<link rel="icon" href="/financas/favicon.ico"/></head>
+
+  <body>
+    <noscript>Ative o JavaScript para usar o app.</noscript>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && window.isSecureContext) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('sw.js').catch(function () {});
+        });
+      }
+    </script>
+  <script src="/financas/_expo/static/js/web/index-a7695cad8b106a1a526d741e5b6c1f74.js" defer></script>
+</body>
+</html>
